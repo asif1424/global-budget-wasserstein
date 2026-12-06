@@ -1,0 +1,8 @@
+# Versions of the run reported in the paper. SciPy matters: other HiGHS
+# versions can return different optimal vertices of degenerate LPs, which
+# changes a few bootstrap-calibrated cells in the third decimal.
+numpy==2.3.5
+scipy==1.16.3
+pandas>=2.2
+scikit-learn>=1.5
+matplotlib>=3.8

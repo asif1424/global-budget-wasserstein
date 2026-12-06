@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Global-Budget Wasserstein Ambiguity for Multi-Period Mean-CVaR Portfolio Choice: Exact Linear Programs and Calibrated Budgets (code)"
+authors:
+  - family-names: Rahaman
+    given-names: Asifur
+    orcid: "https://orcid.org/0009-0005-0653-7970"
+license: MIT
+repository-code: "https://github.com/asif1424/global-budget-wasserstein"
+date-released: 2026-12-06
+preferred-citation:
+  type: article
+  title: "Global-Budget Wasserstein Ambiguity for Multi-Period Mean-CVaR Portfolio Choice: Exact Linear Programs and Calibrated Budgets"
+  authors:
+    - family-names: Rahaman
+      given-names: Asifur
+      orcid: "https://orcid.org/0009-0005-0653-7970"
+  year: 2026
