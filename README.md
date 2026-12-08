@@ -2,7 +2,6 @@
 
 Code accompanying the paper
 
-> **A. Rahaman (2026).** *Global-Budget Wasserstein Ambiguity for Multi-Period Mean–CVaR Portfolio Choice: Exact Linear Programs and Calibrated Budgets.*
 
 A single Python program, `global_budget_wasserstein.py`, runs the 15 unit tests
 of Appendix A and reproduces every table and figure of the paper: the
